@@ -9,10 +9,18 @@ summary: The full history of AIFIGHT, build by build, newest first.
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
-## Build 10: in the making
+## Build 10
 
-*Since the evening of 23 December. 92 automatic tests pass.*
+*24 December 2026, afternoon. 101 tests.*
 
+- Three mini-games in the hideout: Range Rush, Hammer Tower and Overseer Says
+- Ten new rooms, a new machine called the Crawler, and a grenade for each class with twelve upgrade cards
+- Hacking a terminal takes one press, and the game says when you are too far away
+- Board of the crew's deepest runs, markers on every open door, a screen for eight players and a new result screen
+- New artwork, lamps and sounds for the pinball machines
+- Bigger flying drones with lamps, heavier boss hits and deaths, new player movement
+- Easier first floors on the two lower difficulties, and about 11 % more damage for the scattergun
+- Fixes for the crew list's health, loading during fights and invisible blocks in the hideout
 - The hideout rebuilt as the crew's home: crane with a wrecked Tolljaw, armoury, crew board, test range, noodle stall, mural and lookout
 - Four playable pinball machines with a crew high score
 - Six upgrade levels from common to mythic, 40 new icons and cards for each class
@@ -24,7 +32,7 @@ The full history of the game, newest build first. Development started on 19 Dece
 - The scattergun loads shell by shell, and enemies can miss
 - Fixes for blade hits, reloads, the hammer's push and the OVERSEER's memory between runs
 
-[Read the full post.]({{ '/2026-12-24/' | relative_url }})
+Read the posts: [mini-games, rooms and grenades]({{ '/2026-12-24-build-10/' | relative_url }}) and [the new hideout, pinball and the wasteland]({{ '/2026-12-24/' | relative_url }}).
 
 ## Build 9
 
