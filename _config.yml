@@ -1,0 +1,11 @@
+title: AIFIGHT
+description: Dev blog of a co-op cyberpunk shooter for one to eight players, made in Unreal Engine 5.9.
+url: https://emoney-bit.github.io
+baseurl: /aifight-showcase
+permalink: /:year-:month-:day/
+future: true
+plugins: [jekyll-feed]
+exclude: [README.md]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.summary | default: site.description }}">
+<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:description" content="{{ page.summary | default: site.description }}">
+<meta property="og:image" content="{{ page.image | default: '/media/trailer.jpg' | absolute_url }}">
+<link rel="alternate" type="application/atom+xml" title="AIFIGHT" href="{{ '/feed.xml' | absolute_url }}">
+<style>
+:root{--bg:#070a16;--panel:#0e1428;--line:#26304f;--text:#e8ecff;--soft:#a9b3d6;--lime:#e1ff28;--pink:#ff3fb4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding-top:16px;padding-bottom:16px}
+.logo{font-size:28px;font-weight:800;font-style:italic;color:var(--text);text-decoration:none;text-shadow:2px 2px 0 var(--pink);margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+a{color:var(--lime)}
+nav a{color:var(--text);text-decoration:none;font-weight:600;padding:6px 0}
+nav a:hover,nav a[aria-current]{color:var(--lime)}
+a:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+main{padding-top:36px;padding-bottom:64px}
+h1,h2,h3{line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,56px);font-style:italic;margin:0 0 14px}
+h2{font-size:28px;font-style:italic;margin:52px 0 14px}
+h3{font-size:19px;color:var(--lime);margin:30px 0 8px}
+p,ul{max-width:70ch}
+ul{padding-left:22px}
+li{margin:6px 0}
+li::marker{color:var(--pink)}
+img,video{display:block;width:100%;height:auto}
+video{aspect-ratio:16/9;background:#000}
+time,.meta{color:var(--soft);font-size:15px}
+.lead{font-size:20px;color:var(--soft)}
+.posts{display:grid;gap:22px;margin:0;padding:0;max-width:none;list-style:none}
+.posts li{margin:0}
+.card{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--panel);border:1px solid var(--line);color:var(--text);text-decoration:none;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
+.card img{height:100%;object-fit:cover}
+.card div{padding:24px 26px 28px}
+.card h3{font-size:25px;font-style:italic;color:var(--text);margin:6px 0 10px}
+.card:hover h3{color:var(--lime)}
+.card p{margin:0;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;margin:26px 0}
+figure{margin:0}
+figcaption{color:var(--soft);font-size:15px;margin-top:6px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:22px 0 40px}
+@media(max-width:700px){.card{grid-template-columns:1fr}.card img{aspect-ratio:16/9}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="{{ '/' | relative_url }}">AIFIGHT</a>
+<nav aria-label="Main">
+<a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Blog</a>
+<a href="{{ '/builds/' | relative_url }}"{% if page.url == '/builds/' %} aria-current="page"{% endif %}>Every build</a>
+<a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>The game</a>
+</nav>
+</div></header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer><div class="wrap"><a href="{{ '/feed.xml' | relative_url }}">Feed of all updates</a> &middot; All rights reserved. Unreal is a trademark of Epic Games; this project is not affiliated with or endorsed by Epic Games.</div></footer>
+</body>
+</html>
