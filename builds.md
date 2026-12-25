@@ -9,11 +9,28 @@ summary: The full history of AIFIGHT, build by build, newest first.
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
-## Build 13
+## Build 14
 
 *In the making, not in the game yet.*
 
-- In testing: hideout upgrades, air hockey, contracts and goals, paint for suits and guns, new enemies, 20 new rooms, class cards and guns with new strengths
+- In testing: five new melee weapons, a cat for the hideout, finishing moves, hidden rooms and a new ending
+
+## Build 13
+
+*25 December 2026. 265 tests.*
+
+- Three contracts a day, 43 goals and a weekly run
+- Hideout pieces, paint for suits and guns, titles and a boss shelf
+- Air hockey in the hideout
+- Four new enemies, and four elite machines on the hard difficulties
+- 20 new rooms, things that break, and notes to find
+- An Overseer that talks to you, and plates against your favorite damage
+- Twelve new class cards, and new tricks for the bosses
+- Pulse Rifle, Arc Caster, Swarm Launcher and Plasma Launcher have a character of their own
+- The melee weapon replaces the quick melee button
+- New light and floors, calmer effects, 199 new sounds
+- A welcome card for new players
+- New numbers for the two hard difficulties, pay, boss health and floors 16 to 25
 
 ## Build 12
 
