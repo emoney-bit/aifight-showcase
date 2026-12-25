@@ -6,7 +6,7 @@
 
 **[▶ Watch the trailer](https://emoney-bit.github.io/aifight-showcase/)** (72 seconds, with sound; everything in it was filmed in the game's own engine)
 
-**[Read the dev blog](https://emoney-bit.github.io/aifight-showcase/)**: a new post every day with what is new and what got fixed
+**[Read the dev blog](https://emoney-bit.github.io/aifight-showcase/)**: a post with every new build, about what is new and what got fixed
 
 **[Every build](https://emoney-bit.github.io/aifight-showcase/builds/)**: the full history of the game
 
