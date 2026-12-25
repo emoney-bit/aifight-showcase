@@ -9,6 +9,45 @@ summary: The full history of AIFIGHT, build by build, newest first.
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
+## Build 13
+
+*In the making, not in the game yet.*
+
+- In testing: hideout upgrades, air hockey, contracts and goals, paint for suits and guns, new enemies, 20 new rooms, class cards and guns with new strengths
+
+## Build 12
+
+*25 December 2026, early morning. 189 tests.*
+
+- Hacking a terminal is a small game: repeat the signs, and fewer machines come
+- Events on the way from floor 2: Alarm, Vault, Deal and Captured Machine
+- A new machine, the Marshal, on the two hardest difficulties from floor 3
+- Climbing over low cover, pings, and a result screen with an award for each player
+- A living city with ships, drones, a ferry, searchlights and rain
+- Lamps throw shadows in three level styles, 167 new sounds and many new effects
+- A wiped crew can start the lost floor again on the two easier difficulties
+- Clearer graphics settings and new comfort settings
+- The first boss's charge hurts less, and boss health follows the size of the crew
+- Cards show which set they belong to
+- Fix: a damaged save of a run no longer ends the game
+
+## Build 11
+
+*25 December 2026, night. 124 tests.*
+
+- Two new guns, Kerfline and Backspin, and 1,000 data shards for everybody
+- Three new rooms: Foundry, Server Canyon and Blind Court
+- 26 upgrade cards that change how you play, three card sets, and a reveal for Legendary and Mythic cards
+- Floors with 5 to 7 rooms, and easier floors 4 to 9
+- Railspike scope with 2x and 5x, small health bars over the machines, switches for hit and kill markers
+- Streamer mode, a real sign for Overseer Says and a lower counter at Range Rush
+- The first boss drops bombs while it charges
+- Smoother jumping, stopping and reloading, and a stronger Pulse Rifle
+- Progress survives a new build
+- Fixes for players who are away, the last machines of a room, and hits on moving drones for players who joined
+
+Read the post: [the living city, the hacking game and two new guns]({{ '/2026-12-25/' | relative_url }}).
+
 ## Build 10
 
 *24 December 2026, afternoon. 101 tests.*
