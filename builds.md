@@ -9,12 +9,26 @@ summary: The full history of AIFIGHT, build by build, newest first.
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
-## Build 15
+## Build 16
 
 *In the making, not in the game yet.*
 
-- In testing: more new effects, for hits, shields and melee weapons
-- Planned: what you tell us about Build 14
+- In testing: new effects for the smaller machines' attacks, for rooms that move and for the hideout
+- Planned: what you tell us about Builds 14 and 15
+
+## Build 15
+
+*26 December 2026. 325 tests.*
+
+- New effects for finishing moves, grenades and ultimates
+- New entrances and attacks for the five bosses
+- The Overseer's strikes and last moments drawn anew
+- Pictures for warnings that only had a sound, and clearer hits on weak spots and shields
+- New melee swings and shots
+- New smoke and dust, and health drops as a green plus
+- The Gravity Hammer stays out of the helmet, and arms stay clear of guns and visor
+- A clearer sign to the next room, and small repairs to the result screen and the list of public games
+- Fewer freezes when the hideout loads for the first time
 
 ## Build 14
 
