@@ -9,11 +9,33 @@ summary: The full history of AIFIGHT, build by build, newest first.
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
-## Build 14
+## Build 15
 
 *In the making, not in the game yet.*
 
-- In testing: five new melee weapons, a cat for the hideout, finishing moves, hidden rooms and a new ending
+- In testing: more new effects, for hits, shields and melee weapons
+- Planned: what you tell us about Build 14
+
+## Build 14
+
+*26 December 2026. 316 tests.*
+
+- From your feedback: a weapon wall and class statues you can use
+- From your feedback: roofs, a shop that is open at once, a second gun from level 10
+- From your feedback: System Crash heals more, a clear view in mini-games, a hack report for everybody
+- From your feedback: hack rooms are rare, and a whole hack pays a second card
+- From your feedback: harder difficulties, and Twin Volts, a pair of pistols
+- 2,000 free data shards in the alpha instead of 1,000
+- Five new melee weapons, new effects for almost every shot and blast
+- Patch, the hideout's cat, and Plug, the crew's small machine
+- The Overseer as the last boss, an ending and a tutorial
+- Finishing moves, bigger ultimates and six duo moves
+- Twelve gun parts and hidden rooms
+- A lift up the outside of the tower, and weather for every run
+- Boss rooms that change, machines that work together and come apart
+- Floors and fights that differ more, and a new room, the Glass Vault
+- Last Stand and three more pinball machines in the hideout
+- Music and light that follow the fight, and a photo mode
 
 ## Build 13
 
