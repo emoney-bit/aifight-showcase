@@ -9,12 +9,25 @@ summary: The full history of AIFIGHT, build by build, newest first.
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
-## Build 16
+## Build 17
 
 *In the making, not in the game yet.*
 
-- In testing: new effects for the smaller machines' attacks, for rooms that move and for the hideout
-- Planned: what you tell us about Builds 14 and 15
+- Polish instead of new features: new models for the original weapons, better holds, new sounds
+- In testing: new effects for the smaller machines' attacks, for floor traps and for rooms that move
+- Planned: what you tell us about Build 16
+
+## Build 16
+
+*28 December 2026. 334 tests.*
+
+- From your feedback: one screen for your whole build, where you can drop cards and move gun parts
+- From your feedback: a weapon rack in the safe room, a clear way out of it, and nobody holds up the crew
+- From your feedback: bosses with twice the health, stronger floor traps, turrets in the open
+- From your feedback: more kinds of machines from the first floor on, and fewer drones
+- From your feedback: health comes from machines, not from a cleared room
+- From your feedback: the enemy count shows the whole room, and machines show only a health bar
+- Tolljaw walks around barriers, and legs keep running at high speed
 
 ## Build 15
 
