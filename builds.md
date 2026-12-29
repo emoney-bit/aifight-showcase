@@ -2,20 +2,36 @@
 layout: default
 title: Every build
 permalink: /builds/
-summary: The full history of AIFIGHT, build by build, newest first.
+summary: The full history of Overlord, build by build, newest first.
 ---
 
 # Every build
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
-## Build 17
+## Build 18
 
 *In the making, not in the game yet.*
 
-- Polish instead of new features: new models for the original weapons, better holds, new sounds
-- In testing: new effects for the smaller machines' attacks, for floor traps and for rooms that move
-- Planned: what you tell us about Build 16
+- In testing: new gloves for the first-person view, and softer light close to lamps
+- In testing: new sounds for Twin Volts, the Backspin and guns far away
+- Planned: what you tell us about Build 17
+
+## Build 17
+
+*29 December 2026. 348 tests.*
+
+- A new name: Overlord: The Fight for Survival, until now AIFIGHT
+- From your feedback: three times as many machines, shorter warnings, a longer dash pause, rarer health
+- From your feedback: boss blows no shield can stop, and a shield wall that holds all others
+- From your feedback: Plug gets you up when you play alone, and the menu pauses the game
+- From your feedback: free health in the safe room, and cards for everybody who joins late
+- From your feedback: a reward for winning a run, and a whole hack pays an Epic or better
+- From your feedback: recoil, which can be switched off, and no more arrows beside the crosshair
+- 15 new cards for crews, hackers and health, and cards that show their level
+- Nine of the ten original weapons rebuilt, new ways to hold them, 205 new sounds
+- New effects for small machines, floor traps, moving rooms and rain
+- The game keeps itself up to date
 
 ## Build 16
 
