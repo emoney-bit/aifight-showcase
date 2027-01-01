@@ -9,13 +9,26 @@ summary: The full history of Overlord, build by build, newest first.
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
-## Build 18
+## Build 19
 
 *In the making, not in the game yet.*
 
-- In testing: new gloves for the first-person view, and softer light close to lamps
-- In testing: new sounds for Twin Volts, the Backspin and guns far away
-- Planned: what you tell us about Build 17
+- In testing: a version for the Steam Deck, and new sounds for the cards
+- Planned: what you tell us about Build 18
+
+## Build 18
+
+*31 December 2026. 353 tests.*
+
+- From your feedback: more than 200 new posters, and over 80 answers sprayed and pasted by the people who live in the tower
+- From your feedback: damage numbers, which can be switched off
+- From your feedback: stronger recoil, and view, menus and markers that fit ultrawide screens
+- From your feedback: pictures for the Kerfline and the Backspin, and a crosshair for the Twin Volts while you aim in first person
+- New gloves for all four classes in first person, and nine better grips
+- Softer lamps, so that guns and hands no longer turn white beside them
+- Machines that wait keep moving, and playing alone is harder from floor 6 on
+- Larger letters on small screens, and controller buttons on the signs in the hideout
+- The launcher is its own program, AIfight_Launcher.exe
 
 ## Build 17
 
