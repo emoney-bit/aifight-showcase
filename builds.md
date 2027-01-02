@@ -9,12 +9,21 @@ summary: The full history of Overlord, build by build, newest first.
 
 The full history of the game, newest build first. Development started on 19 December 2026.
 
-## Build 19
+## Build 20
 
 *In the making, not in the game yet.*
 
 - In testing: a version for the Steam Deck, and new sounds for the cards
-- Planned: what you tell us about Build 18
+- Planned: what you tell us about Build 19
+
+## Build 19
+
+*1 January 2027. 353 tests.*
+
+- Epic is faster on large screens: about a third more frames at 1440p on our test PC
+- From your feedback: dropping a card that costs max health gives that health back
+- Fires, launcher blasts and large falling machines light up the room
+- Embers swirl up after fires and blasts
 
 ## Build 18
 
